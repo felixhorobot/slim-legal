@@ -198,7 +198,7 @@ through Apple's App Store:
    will have the right (and will be deemed to have accepted the right) to enforce
    this EULA against you as a third-party beneficiary of it.
 9. **Developer contact.** Questions, complaints, or claims regarding the App should
-   be directed to the Developer at **homing.felix.ho@gmail.com**.
+   be directed to the Developer at **slimappsupport@gmail.com**.
 
 ---
 
@@ -214,5 +214,5 @@ statutory consumer rights that cannot be waived.
 
 ## 14. Contact us
 
-**Email:** homing.felix.ho@gmail.com
+**Email:** slimappsupport@gmail.com
 **Support & policies:** <https://felixhorobot.github.io/slim-legal/>

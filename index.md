@@ -16,7 +16,7 @@ to "Recently Deleted" only after you confirm, so you're always in control.
 
 Need help or have a question? Email us — we read every message.
 
-**📧 homing.felix.ho@gmail.com**
+**📧 slimappsupport@gmail.com**
 
 We typically reply within 2 business days.
 

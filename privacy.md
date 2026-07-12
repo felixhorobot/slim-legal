@@ -11,7 +11,7 @@ Slim ("Slim", "the App", "we", "us", or "our") is a photo and video compression
 app that runs **entirely on your device**. This Privacy Policy explains what
 information the App does and does not handle, and your rights over it. We have
 written it to be accurate and plain — if anything is unclear, email us at
-**homing.felix.ho@gmail.com**.
+**slimappsupport@gmail.com**.
 
 **The short version:** Slim has no servers, no accounts, and no analytics. Your
 photos and videos never leave your phone. The only data that exists at all is the
@@ -25,7 +25,7 @@ Pro purchase working — never your name, and never your media.
 Slim is developed and operated by the developer of record listed on the App
 Store product page (the "Developer").
 
-- Contact email: **homing.felix.ho@gmail.com**
+- Contact email: **slimappsupport@gmail.com**
 - Support page: <https://felixhorobot.github.io/slim-legal/>
 
 For the purposes of the EU General Data Protection Regulation (GDPR), the
@@ -149,7 +149,7 @@ follows.
 ### If you are in the European Economic Area, UK, or Switzerland (GDPR/UK GDPR)
 You have the right to access, correct, delete, restrict, or object to processing
 of your personal data, and to data portability. Email
-**homing.felix.ho@gmail.com** and we will help route your request to the relevant
+**slimappsupport@gmail.com** and we will help route your request to the relevant
 processor. You may also lodge a complaint with your local data protection
 authority.
 
@@ -158,7 +158,7 @@ You have the right to know what personal information is collected, to request it
 deletion, to correct it, and to opt out of its "sale" or "sharing." **We do not
 sell or share your personal information**, and we do not process it for
 cross-context behavioral advertising. To make a request, email
-**homing.felix.ho@gmail.com**. We will not discriminate against you for
+**slimappsupport@gmail.com**. We will not discriminate against you for
 exercising these rights.
 
 ### Other regions
@@ -210,5 +210,5 @@ acceptance of the revised policy.
 
 Questions, requests, or concerns about privacy:
 
-**Email:** homing.felix.ho@gmail.com
+**Email:** slimappsupport@gmail.com
 **Support:** <https://felixhorobot.github.io/slim-legal/>
