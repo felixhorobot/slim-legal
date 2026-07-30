@@ -77,14 +77,15 @@ Slim is free to download and includes an optional upgrade, **Slim Pro**, which
 removes the free usage cap and unlocks unlimited compression. Slim Pro is offered
 as:
 
-| Plan | Type | Price (USD)* |
-|---|---|---|
-| Slim Pro — Monthly | Auto-renewing subscription (1 month) | $5.99 |
-| Slim Pro — Annual | Auto-renewing subscription (1 year) | $12.99 |
-| Slim Pro — Lifetime | One-time purchase (non-consumable) | $19.99 |
+| Plan | Type |
+|---|---|
+| Slim Pro — Monthly | Auto-renewing subscription (1 month) |
+| Slim Pro — Annual | Auto-renewing subscription (1 year) |
+| Slim Pro — Lifetime | One-time purchase (non-consumable), does not renew |
 
-\* Prices are shown in the App in your local currency and may vary by region and
-over time. The price displayed at the point of purchase governs.
+Current prices for each option are shown on the upgrade screen in the App and on
+the App Store, in your local currency. Prices may vary by region and change over
+time; the price displayed at the point of purchase governs.
 
 - **Billing.** All transactions, renewals, and cancellations are handled by Apple
   through your Apple ID. Payment is charged to your Apple ID at confirmation of
